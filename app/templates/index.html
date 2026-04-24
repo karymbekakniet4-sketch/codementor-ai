@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeMentor AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="page">
+    <div class="container">
+        <header class="hero">
+            <h1>CodeMentor AI</h1>
+            <p>Python кодын тексеретін оқу көмекшісі</p>
+        </header>
+
+        <section class="form-section">
+            <div class="top-fields">
+                <div class="field">
+                    <label for="studentName">Студент аты</label>
+                    <input type="text" id="studentName" placeholder="Мысалы: Аружан">
+                </div>
+
+                <div class="field">
+                    <label for="topic">Тақырып</label>
+                    <input type="text" id="topic" placeholder="Мысалы: Python циклдері">
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="codeInput">Python коды</label>
+                <textarea id="codeInput" placeholder="Кодты осында жаз..."></textarea>
+            </div>
+
+            <div class="actions">
+                <button id="exampleBtn" class="secondary-btn">Мысал қою</button>
+                <button id="clearBtn" class="secondary-btn">Тазалау</button>
+                <button id="checkBtn" class="primary-btn">Тексеру</button>
+            </div>
+        </section>
+
+        <section class="status-section">
+            <div id="statusBox" class="status-box hidden"></div>
+        </section>
+
+        <section class="summary-grid">
+            <div class="mini-card">
+                <span class="mini-label">Баға</span>
+                <strong id="scoreValue">—</strong>
+            </div>
+
+            <div class="mini-card">
+                <span class="mini-label">Қате түрі</span>
+                <strong id="errorTypeValue">—</strong>
+            </div>
+
+            <div class="mini-card">
+                <span class="mini-label">Студент</span>
+                <strong id="studentValue">—</strong>
+            </div>
+
+            <div class="mini-card">
+                <span class="mini-label">Тақырып</span>
+                <strong id="topicValue">—</strong>
+            </div>
+        </section>
+
+        <section class="results-grid">
+            <div class="card">
+                <div class="card-header">
+                    <h2>Қате</h2>
+                </div>
+                <div id="errorBox" class="card-content">Әзірге нәтиже жоқ...</div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Себебі</h2>
+                </div>
+                <div id="reasonBox" class="card-content">Әзірге нәтиже жоқ...</div>
+            </div>
+
+            <div class="card card-wide">
+                <div class="card-header">
+                    <h2>Дұрыс код</h2>
+                    <button id="copyBtn" class="copy-btn">Көшіру</button>
+                </div>
+                <pre id="fixedCodeBox" class="code-box">Әзірге нәтиже жоқ...</pre>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Кеңес</h2>
+                </div>
+                <div id="adviceBox" class="card-content">Әзірге нәтиже жоқ...</div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Жақсы тұстары</h2>
+                </div>
+                <div id="strengthsBox" class="card-content">Әзірге нәтиже жоқ...</div>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <div class="history-header">
+                <h2>Соңғы тексерулер</h2>
+                <button id="clearHistoryBtn" class="danger-btn">Тарихты өшіру</button>
+            </div>
+            <div id="historyList" class="history-list">
+                <p class="empty-history">Тарих әзірге жоқ...</p>
+            </div>
+        </section>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
